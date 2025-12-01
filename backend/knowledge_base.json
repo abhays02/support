@@ -1,0 +1,137 @@
+[
+  {
+    "id": "KB-001",
+    "title": "Checkout fails on mobile",
+    "category": "Bug",
+    "symptoms": ["500 error", "mobile", "checkout", "payment failed", "cant pay mobile", "checkout not working"],
+    "tags": ["payments", "mobile", "checkout"],
+    "suggested_steps": "1) Switch to WiFi if on mobile data\n2) Clear your browser cache\n3) Try using our desktop website",
+    "resolution_time": "within 1-2 hours"
+  },
+  {
+    "id": "KB-002",
+    "title": "Cannot login after password reset",
+    "category": "Login",
+    "symptoms": ["login failed", "password reset", "cannot sign in", "wrong password", "password not working", "reset password"],
+    "tags": ["auth", "password", "login"],
+    "suggested_steps": "1) Clear browser cache and cookies\n2) Try incognito/private browsing mode\n3) Request a new password reset link",
+    "resolution_time": "immediately with above steps"
+  },
+  {
+    "id": "KB-003",
+    "title": "Charged wrong amount for order",
+    "category": "Billing",
+    "symptoms": ["wrong amount", "overcharged", "billing error", "charged twice", "double charge", "incorrect price", "wrong price"],
+    "tags": ["billing", "order", "payments"],
+    "suggested_steps": "1) Check your order confirmation email for correct amount\n2) Verify no duplicate orders in your account\n3) Share your order number with us",
+    "resolution_time": "within 24-48 hours"
+  },
+  {
+    "id": "KB-004",
+    "title": "Website loading very slowly",
+    "category": "Performance",
+    "symptoms": ["slow loading", "page lag", "timeout", "website slow", "takes forever", "not loading", "spinning"],
+    "tags": ["performance", "speed", "loading"],
+    "suggested_steps": "1) Refresh the page (Ctrl+F5)\n2) Clear browser cache\n3) Try a different browser or device",
+    "resolution_time": "within 30 minutes"
+  },
+  {
+    "id": "KB-005",
+    "title": "Not receiving SMS verification code",
+    "category": "Login",
+    "symptoms": ["2FA not working", "SMS not received", "verification code", "no code", "OTP not coming", "code not received"],
+    "tags": ["auth", "2fa", "sms", "verification"],
+    "suggested_steps": "1) Verify your phone number is correct in settings\n2) Wait 2 minutes before requesting again\n3) Check if your phone blocks unknown SMS\n4) Request email verification as alternative",
+    "resolution_time": "within 10 minutes"
+  },
+  {
+    "id": "KB-006",
+    "title": "Promo code not applying",
+    "category": "Billing",
+    "symptoms": ["promo code", "coupon invalid", "discount not applied", "code expired", "coupon not working", "discount code"],
+    "tags": ["promo", "coupon", "discount"],
+    "suggested_steps": "1) Check if the code has expired\n2) Verify minimum order value is met\n3) Ensure code applies to items in your cart",
+    "resolution_time": "within 1 hour"
+  },
+  {
+    "id": "KB-007",
+    "title": "Order stuck in processing",
+    "category": "Bug",
+    "symptoms": ["order processing", "order stuck", "pending order", "order not confirmed", "waiting", "not shipped"],
+    "tags": ["order", "processing", "status"],
+    "suggested_steps": "1) Check your email for order confirmation\n2) Verify payment was completed\n3) Share your order number with us",
+    "resolution_time": "within 1-2 hours"
+  },
+  {
+    "id": "KB-008",
+    "title": "Account locked out",
+    "category": "Login",
+    "symptoms": ["account locked", "too many attempts", "cannot login", "blocked", "locked out", "access denied"],
+    "tags": ["auth", "security", "locked"],
+    "suggested_steps": "1) Wait 30 minutes for automatic unlock\n2) Use 'Forgot Password' to reset\n3) Contact us for immediate unlock",
+    "resolution_time": "immediately after identity verification"
+  },
+  {
+    "id": "KB-009",
+    "title": "Payment card declined",
+    "category": "Billing",
+    "symptoms": ["card declined", "payment failed", "payment rejected", "card not working", "transaction failed"],
+    "tags": ["billing", "payment", "card"],
+    "suggested_steps": "1) Verify card details are entered correctly\n2) Check with your bank for any blocks\n3) Try a different payment method",
+    "resolution_time": "within 30 minutes"
+  },
+  {
+    "id": "KB-010",
+    "title": "Product images not showing",
+    "category": "Bug",
+    "symptoms": ["images not loading", "broken images", "no pictures", "blank images", "photos missing", "cant see product"],
+    "tags": ["images", "display", "ui"],
+    "suggested_steps": "1) Refresh the page\n2) Clear browser cache\n3) Disable ad blocker temporarily",
+    "resolution_time": "within 1 hour"
+  },
+  {
+    "id": "KB-011",
+    "title": "Order confirmation email missing",
+    "category": "Bug",
+    "symptoms": ["no email", "confirmation missing", "email not received", "no order email", "didnt get email", "where is confirmation"],
+    "tags": ["email", "order", "confirmation"],
+    "suggested_steps": "1) Check spam/junk folder\n2) Verify email address in account settings\n3) Add our email to your contacts",
+    "resolution_time": "within 5 minutes"
+  },
+  {
+    "id": "KB-012",
+    "title": "Mobile app crashing",
+    "category": "Bug",
+    "symptoms": ["app crash", "app crashed", "app crashing", "app not opening", "force close", "app freezes", "app closes", "app stuck", "app keeps closing", "app wont open"],
+    "tags": ["mobile", "crash", "app"],
+    "suggested_steps": "1) Force close and reopen the app\n2) Check for app updates in store\n3) Reinstall the app",
+    "resolution_time": "within 2-4 hours"
+  },
+  {
+    "id": "KB-013",
+    "title": "Refund not received yet",
+    "category": "Billing",
+    "symptoms": ["refund pending", "no refund", "refund delayed", "money not returned", "waiting for refund", "where is refund"],
+    "tags": ["refund", "billing", "payment"],
+    "suggested_steps": "1) Refunds take 5-7 business days to appear\n2) Check the original payment method\n3) Share your order number for status check",
+    "resolution_time": "within 1 hour for status update"
+  },
+  {
+    "id": "KB-014",
+    "title": "Cannot change shipping address",
+    "category": "Bug",
+    "symptoms": ["address change", "shipping address", "cant update address", "wrong address", "change delivery", "edit address"],
+    "tags": ["shipping", "address", "order"],
+    "suggested_steps": "1) If order not shipped: We can update immediately\n2) If shipped: We'll contact carrier for redirect\n3) Share order number and new address",
+    "resolution_time": "within 30 minutes"
+  },
+  {
+    "id": "KB-015",
+    "title": "Social login not working",
+    "category": "Login",
+    "symptoms": ["google login", "facebook login", "social login failed", "cant login with google", "sign in with facebook"],
+    "tags": ["auth", "social", "login"],
+    "suggested_steps": "1) Clear browser cache and cookies\n2) Try the email/password login instead\n3) Make sure social account uses same email",
+    "resolution_time": "within 1 hour"
+  }
+]
