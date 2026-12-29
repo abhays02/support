@@ -1,3 +1,8 @@
+<!-- flight-log-visuals:start -->
+<p align="center"><img src="docs/flight-log/flight-log-motion.gif" width="720" alt="Support Ticket Triage Agent — Flight-Log project identity" /></p>
+<p align="center"><img src="docs/flight-log/flight-log-workflow.gif" width="720" alt="Documented workflow: Submit ticket → Classify issue → Suggest next" /></p>
+<!-- flight-log-visuals:end -->
+
 # Support Ticket Triage Agent
 
 A simple support ticket classification system that uses an LLM to categorize tickets and match them against a knowledge base.
